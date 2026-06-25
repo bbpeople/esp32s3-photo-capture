@@ -36,7 +36,7 @@ static camera_config_t camera_config = {
     .pixel_format = PIXFORMAT_JPEG,
     .frame_size   = FRAMESIZE_SVGA,   // 800x600，够用
     .jpeg_quality = 12,               // 12 是质量，0-63，数值越小质量越好
-    .fb_count     = 1,
+    .fb_count     = 2,
     .fb_location  = CAMERA_FB_IN_PSRAM,
     .grab_mode    = CAMERA_GRAB_WHEN_EMPTY,
 };

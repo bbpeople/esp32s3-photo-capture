@@ -169,6 +169,8 @@ static void http_server_init(void)
     httpd_config_t config = HTTPD_DEFAULT_CONFIG();
     config.server_port = 80;
     config.lru_purge_enable = true;
+    config.stack_size = 8192;
+    config.max_open_sockets = 7;
 
     if (httpd_start(&server, &config) != ESP_OK) {
         ESP_LOGE(TAG, "[3/3] HTTP server FAILED");

@@ -1,5 +1,5 @@
 [1/5] C:\WINDOWS\system32\cmd.exe /C "cd /D D:\youxi\Trae\Trae_EN\test1\build\esp-idf\esptool_py && D:\youxi\esp-idf\Espressif\python_env\idf5.4_py3.11_env\Scripts\python.exe D:/youxi/esp-idf/Espressif/frameworks/esp-idf-v5.4.3/components/partition_table/check_sizes.py --offset 0x8000 partition --type app D:/youxi/Trae/Trae_EN/test1/build/partition_table/partition-table.bin D:/youxi/Trae/Trae_EN/test1/build/esp32s3-photo-capture.bin"
-esp32s3-photo-capture.bin binary size 0xc2520 bytes. Smallest app partition is 0x177000 bytes. 0xb4ae0 bytes (48%) free.
+esp32s3-photo-capture.bin binary size 0xdabb0 bytes. Smallest app partition is 0x177000 bytes. 0x9c450 bytes (42%) free.
 [2/5] Performing build step for 'bootloader'
 [1/1] C:\WINDOWS\system32\cmd.exe /C "cd /D D:\youxi\Trae\Trae_EN\test1\build\bootloader\esp-idf\esptool_py && D:\youxi\esp-idf\Espressif\python_env\idf5.4_py3.11_env\Scripts\python.exe D:/youxi/esp-idf/Espressif/frameworks/esp-idf-v5.4.3/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 D:/youxi/Trae/Trae_EN/test1/build/bootloader/bootloader.bin"
 Bootloader binary size 0x5760 bytes. 0x28a0 bytes (32%) free.
@@ -21,50 +21,53 @@ Changing baud rate to 460800
 Changed.
 Configuring flash size...
 Flash will be erased from 0x00000000 to 0x00005fff...
-Flash will be erased from 0x00010000 to 0x000d2fff...
+Flash will be erased from 0x00010000 to 0x000eafff...
 Flash will be erased from 0x00008000 to 0x00008fff...
 SHA digest in image updated
 Compressed 22368 bytes to 14207...
 Writing at 0x00000000... (100 %)
-Wrote 22368 bytes (14207 compressed) at 0x00000000 in 0.6 seconds (effective 315.9 kbit/s)...
+Wrote 22368 bytes (14207 compressed) at 0x00000000 in 0.6 seconds (effective 314.0 kbit/s)...
 Hash of data verified.
-Compressed 795936 bytes to 497194...
-Writing at 0x00010000... (3 %)
-Writing at 0x0001c8e0... (6 %)
-Writing at 0x00025ef4... (9 %)
-Writing at 0x000315a1... (12 %)
-Writing at 0x00037947... (16 %)
-Writing at 0x0003de32... (19 %)
-Writing at 0x00043e37... (22 %)
-Writing at 0x00049d55... (25 %)
-Writing at 0x0004fb01... (29 %)
-Writing at 0x00055813... (32 %)
-Writing at 0x0005a9b7... (35 %)
-Writing at 0x0005fe2e... (38 %)
-Writing at 0x000656fd... (41 %)
-Writing at 0x0006aba2... (45 %)
-Writing at 0x0006ff37... (48 %)
-Writing at 0x000754a8... (51 %)
-Writing at 0x0007b68b... (54 %)
-Writing at 0x00080e2f... (58 %)
-Writing at 0x00086b28... (61 %)
-Writing at 0x0008c87c... (64 %)
-Writing at 0x000920e0... (67 %)
-Writing at 0x00097c92... (70 %)
-Writing at 0x0009dac9... (74 %)
-Writing at 0x000a3a2c... (77 %)
-Writing at 0x000a8f87... (80 %)
-Writing at 0x000b1dd2... (83 %)
-Writing at 0x000b7a3e... (87 %)
-Writing at 0x000be5a0... (90 %)
-Writing at 0x000c489e... (93 %)
-Writing at 0x000cb02a... (96 %)
-Writing at 0x000d008e... (100 %)
-Wrote 795936 bytes (497194 compressed) at 0x00010000 in 11.7 seconds (effective 544.9 kbit/s)...
+Compressed 895920 bytes to 552021...
+Writing at 0x00010000... (2 %)
+Writing at 0x0001cd8e... (5 %)
+Writing at 0x000268b8... (8 %)
+Writing at 0x0002fe92... (11 %)
+Writing at 0x00039c47... (14 %)
+Writing at 0x0003f968... (17 %)
+Writing at 0x00045877... (20 %)
+Writing at 0x0004c0b6... (23 %)
+Writing at 0x00052bf9... (26 %)
+Writing at 0x0005a837... (29 %)
+Writing at 0x00060961... (32 %)
+Writing at 0x00066a8f... (35 %)
+Writing at 0x0006c9a0... (38 %)
+Writing at 0x0007257d... (41 %)
+Writing at 0x00077f36... (44 %)
+Writing at 0x0007cf92... (47 %)
+Writing at 0x00082709... (50 %)
+Writing at 0x00087e29... (52 %)
+Writing at 0x0008d349... (55 %)
+Writing at 0x00092840... (58 %)
+Writing at 0x000980ad... (61 %)
+Writing at 0x0009e093... (64 %)
+Writing at 0x000a3913... (67 %)
+Writing at 0x000a953b... (70 %)
+Writing at 0x000af31f... (73 %)
+Writing at 0x000b4b3a... (76 %)
+Writing at 0x000ba8df... (79 %)
+Writing at 0x000c0b67... (82 %)
+Writing at 0x000c63db... (85 %)
+Writing at 0x000cc0bf... (88 %)
+Writing at 0x000d4f2c... (91 %)
+Writing at 0x000dabff... (94 %)
+Writing at 0x000e0f94... (97 %)
+Writing at 0x000e6b07... (100 %)
+Wrote 895920 bytes (552021 compressed) at 0x00010000 in 13.1 seconds (effective 547.9 kbit/s)...
 Hash of data verified.
 Compressed 3072 bytes to 105...
 Writing at 0x00008000... (100 %)
-Wrote 3072 bytes (105 compressed) at 0x00008000 in 0.0 seconds (effective 650.0 kbit/s)...
+Wrote 3072 bytes (105 compressed) at 0x00008000 in 0.0 seconds (effective 631.9 kbit/s)...
 Hash of data verified.
 
 Leaving...
