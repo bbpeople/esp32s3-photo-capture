@@ -1,7 +1,7 @@
 {
     "version":            "1.2",
     "project_name":       "esp32s3-photo-capture",
-    "project_version":    "ec8f9d5-dirty",
+    "project_version":    "d4a6e4c-dirty",
     "project_path":       "D:/youxi/Trae/Trae_EN/test1",
     "idf_path":           "D:/youxi/esp-idf/Espressif/frameworks/esp-idf-v5.4.3",
     "build_dir":          "D:/youxi/Trae/Trae_EN/test1/build",
