@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+D:/youxi/Trae/Trae_EN/test1/build/CMakeFiles/bootloader
+D:/youxi/Trae/Trae_EN/test1/build/CMakeFiles/bootloader.rule
+D:/youxi/Trae/Trae_EN/test1/build/CMakeFiles/bootloader-complete.rule
+D:/youxi/Trae/Trae_EN/test1/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+D:/youxi/Trae/Trae_EN/test1/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+D:/youxi/Trae/Trae_EN/test1/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+D:/youxi/Trae/Trae_EN/test1/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+D:/youxi/Trae/Trae_EN/test1/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+D:/youxi/Trae/Trae_EN/test1/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+D:/youxi/Trae/Trae_EN/test1/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

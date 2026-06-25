@@ -29,7 +29,7 @@ static camera_config_t camera_config = {
     .pin_pclk   = 13,     // PCLK  GPIO13 (像素时钟)
 
     /* 输出格式：JPEG 直接出图，不进过 RGB 转换，省内存 */
-    .xclk_freq_hz = 20000000,
+    .xclk_freq_hz = 10000000,    // 从 20MHz 降到 10MHz，减小电流冲击
     .ledc_timer   = LEDC_TIMER_0,
     .ledc_channel = LEDC_CHANNEL_0,
 
