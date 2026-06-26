@@ -1,0 +1,15 @@
+build/
+*.bin
+*.elf
+*.map
+sdkconfig
+sdkconfig.old
+sdkconfig.defaults
+.vscode/
+.idea/
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+managed_components/
+**/__pycache__/
+*.pyc
